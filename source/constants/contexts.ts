@@ -1195,5 +1195,9 @@ export default Object.freeze({
 		title: localise("entryRequests.userAccepted.title", locale)(),
 		description: localise("entryRequests.userAccepted.description", locale),
 	}),
+	acceptedOntoServer: ({ localise, locale }) => ({
+		title: localise("entryRequests.acceptedOntoServer.title", locale)(),
+		description: localise("entryRequests.acceptedOntoServer.description", locale),
+	}),
 } satisfies Record<string, ContextBuilder<any>>);
 export type { ContextBuilder };

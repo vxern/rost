@@ -55,5 +55,7 @@
   "antiFlood.floodDetectedAndTimedOut.description.messages.two": "{two} messages",
   "antiFlood.floodDetectedAndTimedOut.description.messages.many": "{many} messages",
   "entryRequests.userAccepted.title": "User accepted",
-  "entryRequests.userAccepted.description": "{user_mention} has been accepted onto the server by {moderator_mention}."
+  "entryRequests.userAccepted.description": "{user_mention} has been accepted onto the server by {moderator_mention}.",
+  "entryRequests.acceptedOntoServer.title": "Welcome!",
+  "entryRequests.acceptedOntoServer.description": "Your request to join **{server_name}** has been accepted. Welcome aboard!"
 }

@@ -1,6 +1,7 @@
 ## Next (WIP)
 
 - Removed the banned topics section from the information notice.
+- The bot now sends a DM to users when they are accepted onto the server.
 
 ## 5.2.0
 

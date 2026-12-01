@@ -615,6 +615,34 @@ class VerificationPromptService extends PromptService<{
 				args: [author, voter],
 			});
 
+			{
+				const strings = constants.contexts.acceptedOntoServer({
+					localise: this.client.localise,
+					locale: this.guildLocale,
+				});
+				this.client.bot.helpers
+					.getDmChannel(author.id)
+					.then((channel) =>
+						this.client.bot.helpers.sendMessage(channel.id, {
+							embeds: [
+								{
+									title: strings.title,
+									description: strings.description({ server_name: guild.name }),
+									color: constants.colours.green,
+								},
+							],
+						}),
+					)
+					.catch((error) =>
+						this.log.warn(
+							error,
+							`Failed to notify ${this.client.diagnostics.user(
+								authorDocument.userId,
+							)} of their acceptance onto ${this.client.diagnostics.guild(guild)}.`,
+						),
+					);
+			}
+
 			if (this.guildDocument.hasEnabled("alerts")) {
 				const strings = constants.contexts.userAccepted({
 					localise: this.client.localise,
